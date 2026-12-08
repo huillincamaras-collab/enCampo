@@ -1,0 +1,10 @@
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
+.env
+
+__pycache__/
+*.pyc
+encampo_snapshot.txt
+snapshot.py

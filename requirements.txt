@@ -1,6 +1,8 @@
-streamlit>=1.30.0
+streamlit>=1.37.0
 leafmap>=0.30.0
 folium>=0.15.0
 pandas>=2.0.0
 numpy>=1.24.0
 python-dotenv>=1.0.0
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9
